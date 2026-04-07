@@ -1,0 +1,58 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    int choice;
+    char message[50];
+
+    printf("=== Li-Fi Data Transfer System ===\n");
+
+    while (1) {
+        printf("\nSelect Message to Transmit:\n");
+        printf("1. Enemy detected\n");
+        printf("2. Under attack\n");
+        printf("3. Move forward\n");
+        printf("4. Abort\n");
+        printf("5. Fallback\n");
+        printf("6. Hold position\n");
+        printf("7. Rally point\n");
+        printf("8. Check point\n");
+        printf("9. Fire\n");
+        printf("10. Missile launch\n");
+        printf("11. Contact battalion\n");
+        printf("12. Mission 2 on\n");
+        printf("0. Exit\n");
+
+        printf("Enter your choice: ");
+        scanf("%d", &choice);
+
+        switch (choice) {
+            case 1: strcpy(message, "Enemy detected"); break;
+            case 2: strcpy(message, "Under attack"); break;
+            case 3: strcpy(message, "Move forward"); break;
+            case 4: strcpy(message, "Abort"); break;
+            case 5: strcpy(message, "Fallback"); break;
+            case 6: strcpy(message, "Hold position"); break;
+            case 7: strcpy(message, "Rally point"); break;
+            case 8: strcpy(message, "Check point"); break;
+            case 9: strcpy(message, "Fire"); break;
+            case 10: strcpy(message, "Missile launch"); break;
+            case 11: strcpy(message, "Contact battalion"); break;
+            case 12: strcpy(message, "Mission 2 on"); break;
+            case 0:
+                printf("Exiting...\n");
+                return 0;
+            default:
+                printf("Invalid choice!\n");
+                continue;
+        }
+
+        // Simulate Li-Fi transmission
+        printf("Transmitting via Li-Fi: %s\n", message);
+
+        // Here you can integrate with Arduino / Li-Fi hardware
+        // Example: send message as binary or via serial
+    }
+
+    return 0;
+}
